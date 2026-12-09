@@ -1,6 +1,6 @@
 # express-mysql-cloudinary-kit
 
-Libreria di moduli backend condivisi per applicazioni Node.js/Express con database MySQL (Aiven) e storage immagini su Cloudinary.
+Libreria di moduli backend condivisi per applicazioni Node.js/Express con database PostgreSQL (Aiven) e storage immagini su Cloudinary.
 
 ## Installazione
 
@@ -11,7 +11,7 @@ npm install github:FrancescoMoretti/express-mysql-cloudinary-kit
 ## Moduli
 
 **Database**
-- `createPool(config)` — crea un pool `mysql2/promise` con SSL, a partire da host/porta/utente/password/database/certificato (con default per `waitForConnections`/`connectionLimit`/`queueLimit`)
+- `createPool(config)` — crea un pool `pg` con SSL, a partire da host/porta/utente/password/database/certificato (con default per `connectionLimit`)
 - `keepAlive(pool)` — ping periodico (ogni 12h) per evitare il timeout della connessione
 
 **Cloudinary**

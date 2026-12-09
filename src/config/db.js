@@ -1,13 +1,13 @@
-const mysql=require('mysql2/promise');
+const {Pool}=require('pg');
 
-function createPool({host, port, user, password, database, ca, waitForConnections=true, connectionLimit=10, queueLimit=0}){
-    return mysql.createPool({
+function createPool({host, port, user, password, database, ca, connectionLimit=10}){
+    const pool=new Pool({
         host, port, user, password, database,
         ssl: {ca},
-        waitForConnections,
-        connectionLimit,
-        queueLimit
+        max: connectionLimit
     });
+    pool.on('error', err=>console.error('Errore su pool Postgres: ', err));
+    return pool;
 };
 
 module.exports={createPool};

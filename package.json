@@ -1,7 +1,7 @@
 {
   "name": "express-mysql-cloudinary-kit",
   "version": "1.1.1",
-  "description": "Libreria per servizi web basati su Express (Node.js), db MySQL e Cloudinary",
+  "description": "Libreria per servizi web basati su Express (Node.js), db PostgreSQL (Aiven) e Cloudinary",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -22,6 +22,6 @@
     "cloudinary": "^2.11.0",
     "express-rate-limit": "^8.7.0",
     "multer": "^2.4.0",
-    "mysql2": "^3.24.4"
+    "pg": "^8.23.1"
   }
 }
