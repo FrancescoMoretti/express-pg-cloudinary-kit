@@ -1,11 +1,11 @@
-# express-mysql-cloudinary-kit
+# express-pg-cloudinary-kit
 
 Libreria di moduli backend condivisi per applicazioni Node.js/Express con database PostgreSQL (Aiven) e storage immagini su Cloudinary.
 
 ## Installazione
 
 ```bash
-npm install github:FrancescoMoretti/express-mysql-cloudinary-kit
+npm install github:FrancescoMoretti/express-pg-cloudinary-kit
 ```
 
 ## Moduli
@@ -42,7 +42,7 @@ npm install github:FrancescoMoretti/express-mysql-cloudinary-kit
 Nel progetto che la installa:
 
 ```javascript
-const {createPool, createCloudinary, validaStringa} = require('express-mysql-cloudinary-kit');
+const {createPool, createCloudinary, validaStringa} = require('express-pg-cloudinary-kit');
 
 const pool = createPool({
     host: process.env.DB_HOST,
@@ -54,7 +54,7 @@ Per gli script frontend (`escapeHTML`, `slider.js`), il progetto ospitante deve 
 
 ```javascript
 app.use('/lib', express.static(
-    path.join(path.dirname(require.resolve('express-mysql-cloudinary-kit/package.json')), 'client')
+    path.join(path.dirname(require.resolve('express-pg-cloudinary-kit/package.json')), 'client')
 ));
 ```
 

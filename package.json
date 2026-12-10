@@ -1,6 +1,6 @@
 {
-  "name": "express-mysql-cloudinary-kit",
-  "version": "1.1.1",
+  "name": "express-pg-cloudinary-kit",
+  "version": "2.0.0",
   "description": "Libreria per servizi web basati su Express (Node.js), db PostgreSQL (Aiven) e Cloudinary",
   "main": "index.js",
   "scripts": {
@@ -8,15 +8,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/FrancescoMoretti/express-mysql-cloudinary-kit.git"
+    "url": "git+https://github.com/FrancescoMoretti/express-pg-cloudinary-kit.git"
   },
   "keywords": [],
   "author": "",
   "license": "UNLICENSED",
   "bugs": {
-    "url": "https://github.com/FrancescoMoretti/express-mysql-cloudinary-kit/issues"
+    "url": "https://github.com/FrancescoMoretti/express-pg-cloudinary-kit/issues"
   },
-  "homepage": "https://github.com/FrancescoMoretti/express-mysql-cloudinary-kit#readme",
+  "homepage": "https://github.com/FrancescoMoretti/express-pg-cloudinary-kit#readme",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cloudinary": "^2.11.0",
