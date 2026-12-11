@@ -1,6 +1,6 @@
 {
   "name": "express-pg-cloudinary-kit",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Libreria per servizi web basati su Express (Node.js), db PostgreSQL (Aiven) e Cloudinary",
   "main": "index.js",
   "scripts": {
